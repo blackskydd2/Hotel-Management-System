@@ -1,0 +1,75 @@
+╔══════════════════════════════════════════════════════════════╗
+║     HOTEL RESERVATION SYSTEM - QUICK START GUIDE            ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 SAMPLE DATA INCLUDED:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ 8 Rooms (Single, Double, Deluxe)
+✅ 5 Customers (with phone numbers and ID proofs)
+✅ 3 Bookings (with dates and amounts)
+✅ 3 Invoices (with payment details)
+
+🚀 TO RUN THE SYSTEM:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Open terminal in project folder
+2. Run: java MainMenu
+3. Follow the menu options
+
+📊 QUICK TEST SCENARIOS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TEST 1: View Existing Data
+  → Main Menu → 1 (Room Management) → 4 (View All Rooms)
+  → Main Menu → 2 (Customer Management) → 2 (View All Customers)
+  → Main Menu → 3 (Booking Management) → 2 (View All Bookings)
+
+TEST 2: Search Existing Booking
+  → Main Menu → 5 (Search) → 1 (Search Booking by ID)
+  → Enter: 1 (to see Rohan Patil's booking)
+
+TEST 3: Create New Booking
+  → Main Menu → 3 (Booking Management) → 1 (Create New Booking)
+  → Customer ID: 4 (Sneha Desai)
+  → Room ID: 2 (Room 102)
+  → Check-in: 2025-03-01
+  → Check-out: 2025-03-03
+
+TEST 4: Generate Invoice
+  → Main Menu → 4 (Invoice Management) → 2 (View Invoice)
+  → Enter Booking ID: 1
+  → See formatted invoice!
+
+📝 SAMPLE DATA SUMMARY:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ROOMS:
+  Room 101 - Single - Rs.1500/day - Available
+  Room 102 - Single - Rs.1500/day - Available
+  Room 201 - Double - Rs.2500/day - Available
+  Room 301 - Deluxe - Rs.3500/day - Available
+
+CUSTOMERS:
+  ID 1: Rohan Patil (9876543210)
+  ID 2: Priya Sharma (9876543211)
+  ID 3: Amit Kumar (9876543212)
+  ID 4: Sneha Desai (9876543213)
+  ID 5: Rajesh Singh (9876543214)
+
+EXISTING BOOKINGS:
+  Booking 1: Rohan → Room 101 (Feb 10-13) → Rs.4500
+  Booking 2: Priya → Room 201 (Feb 15-17) → Rs.5000
+  Booking 3: Amit → Room 301 (Feb 20-22) → Rs.7000
+
+💡 TIPS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Date format: yyyy-MM-dd (e.g., 2025-02-10)
+• All data is saved automatically
+• Next IDs are auto-generated (Room 9, Customer 6, etc.)
+• Check room availability before booking
+
+📚 FOR DETAILED GUIDE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Read: SAMPLE_DATA_GUIDE.md
+
+═══════════════════════════════════════════════════════════════
+
